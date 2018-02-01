@@ -1,0 +1,59 @@
+USER STORIES
+
+*	As a user I want to quickly go to the most Important sections so view the information I'm looking for.
+o	Navigation header
+o	Logo Link to home 
+
+*	As a user after reading the page I want to see the other pages
+o	Navigation fouter
+
+*	As a user I want to ask the photographer a question so I can get an answer.
+o	Contact form
+o	Contact details
+
+*	As a user I want to see a total overview of pictures so I can view all the work of the photographer
+o	Photo gallery
+o	Image frames
+
+*	As a user I want to be able to sort pictures by category so I can view the photographer specialties.
+o	Photo gallery with filter
+
+*	As a user I want to view the pictures separate so I can view the details
+o	Enlarge selected picture (light box)
+
+*	As a user I want to see the social media accounts so I can follow the photographer on social media.
+o	Social icons (over)
+o	Link to social media
+
+*	As a user I want read more about the photographer so I can get to know her.
+o	About element
+o	Portrait picture photographer
+o	Text written by photographer
+
+*	As a user I want to get a good impression so I know the photographer is a professional.
+o	Logo
+o	Previous clients (logo's)
+o	Experience / resumé photographer
+
+*	As a user I want to visit the website on different devices so I can check the website where ever I am.
+o	Mobile responsive website
+o	Media Queries
+
+*	As a photographer, I want to track visits and visitors of my portfolio 
+o	Google analytics
+
+*	As a photographer, I want to show my 3 favorite pictures so I can give a good first impression of my work
+o	Picture slider
+
+*	As a photographer, I want to easily show my recent work so my site is up to date
+o	Instagram custom gallery feed
+
+*	As a photographer, I want to clients to recognize my company so they are sure that they are on the right website
+o	Company logo
+o	Flaticon
+
+*	 As a photographer, I want to show my work in the media so I can convince potential clients to work with me
+o	Links to external sites
+
+*	As a photographer, I want potential clients to easily find me online so I can work with them.
+o	SEO
